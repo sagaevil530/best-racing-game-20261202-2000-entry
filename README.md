@@ -1,8 +1,8 @@
 # Amberline GP
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/best-racing-game-20261202-2000)
-[![owner](https://img.shields.io/badge/owner-sagaevil530-lightgrey)](https://github.com/sagaevil530/best-racing-game-20261202-2000-entry)
-[![repo](https://img.shields.io/badge/repo-best--racing--game--20261202--2000--entry-lightgrey)](https://github.com/sagaevil530/best-racing-game-20261202-2000-entry)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/sagaevil530/best-racing-game-20261202-2000-entry/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/sagaevil530/best-racing-game-20261202-2000-entry/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 A top-down arcade racer for the make.fun **best-racing-game-20261202-2000** bounty ($100 USDC, entries close 2026-12-03T20:00:00Z).
 
